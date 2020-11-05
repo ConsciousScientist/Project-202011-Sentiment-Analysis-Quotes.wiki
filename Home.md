@@ -9,5 +9,9 @@ The project was a bit more than what I have described in the Readme. In my work,
 For IP reasons I can not reveal the whole idea. As I said, all I want is for you to see my visualisation skills. Enjoy and please ask me if you have any question.
 
 
-### Some images
+### Some of the Slides
+
+![](https://github.com/ConsciousScientist/Pictures-and-Images/blob/main/Slide%201.png)
+
+![](https://github.com/ConsciousScientist/Pictures-and-Images/blob/main/Slide%202.png)
 
